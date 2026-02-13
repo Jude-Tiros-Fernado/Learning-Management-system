@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="context" prefHeight="701.0" prefWidth="833.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.JFSoftwere.LMS.Controller.ProgrameManagementFormController">
+   <children>
+      <Label layoutX="327.0" layoutY="16.0" prefHeight="23.0" prefWidth="209.0" text="Programe Management" textFill="#6d214f">
+         <font>
+            <Font name="Times New Roman Bold Italic" size="20.0" />
+         </font>
+      </Label>
+      <Button fx:id="BackBtn" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#BackToDashBoardOnAction" text="&lt;-Back">
+         <font>
+            <Font name="System Bold Italic" size="13.0" />
+         </font>
+      </Button>
+      <Separator layoutX="14.0" layoutY="59.0" prefHeight="0.0" prefWidth="809.0" />
+      <Button fx:id="addProgramBtn" layoutX="715.0" layoutY="15.0" mnemonicParsing="false" onAction="#addProgrameOnAction" style="-fx-background-color: #182c61;" text="New Programe" textFill="#f0f1f4">
+         <font>
+            <Font name="System Bold Italic" size="13.0" />
+         </font>
+      </Button>
+      <TextField fx:id="tetragramId" editable="false" layoutX="39.0" layoutY="79.0" prefHeight="26.0" prefWidth="171.0" promptText="Programe ID" />
+      <TextField fx:id="txtprogrameName" layoutX="222.0" layoutY="79.0" prefHeight="26.0" prefWidth="180.0" promptText="Programe Name" />
+      <TextField fx:id="txtProgrameCost" layoutX="417.0" layoutY="79.0" prefHeight="26.0" prefWidth="189.0" promptText="Cost" />
+      <TextField fx:id="txtSearchModules" layoutX="39.0" layoutY="119.0" onAction="#moduleAddTableOnAction" prefHeight="26.0" prefWidth="729.0" promptText="enter the module name tou want to add here " />
+      <ComboBox fx:id="cbxTeacher" layoutX="618.0" layoutY="79.0" prefWidth="150.0" promptText="Teacher" />
+      <TableView fx:id="moduleTable" layoutX="39.0" layoutY="170.0" prefHeight="200.0" prefWidth="730.0">
+        <columns>
+          <TableColumn fx:id="colId" prefWidth="118.39999771118164" text="ID" />
+            <TableColumn fx:id="colModuleName" prefWidth="378.3999786376953" text="Module Name" />
+            <TableColumn fx:id="colRemove" prefWidth="235.19989013671875" text="Remove" />
+        </columns>
+      </TableView>
+      <TableView fx:id="programeTable" layoutX="39.0" layoutY="447.0" prefHeight="200.0" prefWidth="730.0">
+         <columns>
+            <TableColumn fx:id="colprogrameId" prefWidth="75.0" text="#ID" />
+            <TableColumn fx:id="colProgrameName" prefWidth="148.0000762939453" text="Programe Name" />
+            <TableColumn fx:id="colTeacher" prefWidth="140.7999267578125" text="Teacher" />
+            <TableColumn fx:id="colModules" prefWidth="137.5999755859375" text="Modules" />
+            <TableColumn fx:id="colCost" prefWidth="113.60003662109375" text="Cost" />
+            <TableColumn fx:id="colProgrameOptions" prefWidth="121.59991455078125" text="Options" />
+         </columns>
+      </TableView>
+      <TextField fx:id="txtSearchPrograme" layoutX="45.0" layoutY="403.0" prefHeight="26.0" prefWidth="617.0" promptText="Search Programe ( Enter the progarme Name)" />
+      <Button fx:id="btnSave" layoutX="673.0" layoutY="402.0" mnemonicParsing="false" onAction="#prorameSaveOnActions" prefHeight="27.0" prefWidth="95.0" style="-fx-background-color: #1B9CFC;" text="Save" textFill="#f0f1f4">
+         <font>
+            <Font name="System Bold Italic" size="13.0" />
+         </font>
+      </Button>
+      <Label layoutX="-53.0" layoutY="582.0" text="Label" />
+      <Label fx:id="lblcompany" layoutX="2.0" layoutY="674.0" prefHeight="23.0" prefWidth="220.0" style="-fx-background-color: Defult;" />
+      <Label fx:id="lblversion" alignment="CENTER_RIGHT" layoutX="611.0" layoutY="674.0" prefHeight="23.0" prefWidth="220.0" style="-fx-background-color: Defult;" />
+   </children>
+</AnchorPane>
